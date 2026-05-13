@@ -34,8 +34,7 @@ targets:
       - path: RealityResonance
         excludes:
           - "**/*.md"
-    resources:
-      - path: RealityResonance/Resources/Assets.xcassets
+          - "Info.plist"
     info:
       path: RealityResonance/Info.plist
       properties:
@@ -56,7 +55,6 @@ targets:
           - bluetooth-peripheral
         UIRequiredDeviceCapabilities:
           - arm64
-        UIAppFonts: []
     settings:
       base:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
